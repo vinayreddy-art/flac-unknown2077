@@ -8,7 +8,7 @@
 
 const MANIFEST = {
   id: "dev.unknown2077.flac",
-  name: "Lossless FLAC",
+  name: "Vinay Hi- Res",
   version: "1.1.2",
   resources: ["search", "stream"],
   allowDownloads: 1,
